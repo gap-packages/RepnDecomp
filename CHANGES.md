@@ -1,4 +1,8 @@
-This file describes changes in the RepnDecomp package.
+# This file describes changes in the RepnDecomp package.
+
+## 1.3.2 (2026-12-04)
+
+ - see https://github.com/gap-packages/RepnDecomp/releases
 
 ## 1.3.1 (2025-09-10)
 
