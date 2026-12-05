@@ -10,8 +10,8 @@ SetPackageInfo( rec(
 
 PackageName := "RepnDecomp",
 Subtitle := "Decompose representations of finite groups into irreducibles",
-Version := "1.3.1",
-Date := "10/09/2025", # dd/mm/yyyy format
+Version := "1.3.2",
+Date := "04/12/2026", # dd/mm/yyyy format
 License := "GPL-3.0",
 
 Persons := [
