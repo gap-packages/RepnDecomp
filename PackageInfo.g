@@ -73,8 +73,7 @@ PackageDoc := rec(
 
 Dependencies := rec(
   GAP := ">= 4.10",
-  NeededOtherPackages := [ [ "GAPDoc", ">= 1.6.1" ],
-                           [ "GRAPE", ">= 4.8.1" ] ],
+  NeededOtherPackages := [ [ "GRAPE", ">= 4.8.1" ] ],
   SuggestedOtherPackages := [ [ "IO", ">= 4.7.0" ] ],
   ExternalConditions := [ ],
 ),
