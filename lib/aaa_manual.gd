@@ -89,9 +89,9 @@
 #! * <Ref Func="UnitaryRepresentation" />
 #! * <Ref Func="IsUnitaryRepresentation" />
 
-#! @Chapter Decomposing representations into irreducibles
+#! @Chapter Computing decompositions of representations
 
-#! @Chapter Centraliser (commutant) rings
+#! @Chapter Centralizer (commutant) rings
 
 #! @Chapter Isomorphisms between representations
 
