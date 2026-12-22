@@ -20,7 +20,7 @@ This package is useful in, for example, semidefinite programming and
 optimisation/feasibility problems involving coding theory, graph
 theory, algebraic geometry, combinatorics and more (see
 https://arxiv.org/abs/1007.2905 for more examples of possible
-applications). Specifically, it allows to achieve substantial
+applications). Specifically, it allows one to achieve substantial
 reductions in the dimension of these problems; potentially known
 results, e.g. on upper bounds on sizes of nonlinear codes, could be
 improved with the functions implemented in this package.

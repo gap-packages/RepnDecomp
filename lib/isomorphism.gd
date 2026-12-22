@@ -18,7 +18,7 @@
 #!   element of the fixed subspace of $\rho \otimes \tau^*$.
 #!
 #! * `use_orbit_sum`: Finds an isomorphism by summing orbits of the
-#!   the action of $\rho \otimes \tau^*$ on matrices. Note that orbits
+#!   action of $\rho \otimes \tau^*$ on matrices. Note that orbits
 #!   could be very large, so this could be as bad as summing over the
 #!   whole group.
 #!
@@ -74,7 +74,7 @@ DeclareGlobalFunction( "AreRepsIsomorphic" );
 #! <P/>
 
 #! @Arguments A, rho, tau
-#! @Returns true if <A>rho</A> and <A>tau</A> are isomorphic as as
+#! @Returns true if <A>rho</A> and <A>tau</A> are isomorphic as
 #! representations with the isomorphism given by the linear map
 #! <A>A</A>
 DeclareGlobalFunction( "IsLinearRepresentationIsomorphism" );
